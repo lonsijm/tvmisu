@@ -11,28 +11,35 @@
 <header><a href="../" aria-label="Tvmisu"><img src="../mark.svg" alt="Tvmisu"></a><a href="../support/">Support</a></header>
 <p class="label">Privacy policy</p>
 <h1>Your films stay yours.</h1>
-<p>Tvmisu is a library and player for the films on your own drives. It has no account, no server of its own, no analytics, no tracking and no adverts. I, the developer of Tvmisu, receive no information about you or your films.</p>
+<p>Tvmisu is a library and player for the films on your own drives. The app has no account, no server of its own, no analytics, no tracking and no adverts. I, the developer of Tvmisu, receive no information about you or your films from it. The browser version and the website tvmisu.com work a little differently, as described below.</p>
 
 <h2>Your films and folders</h2>
-<p>Tvmisu reads the names, sizes and pictures of the files in the folders you choose, and plays them from where they are. Films are never copied, uploaded or shared. Which folders you added, your ratings, notes, tags, chosen pictures and where you stopped watching are kept on your device. On Android, if you have turned on Google's backup, your device may include these settings in your private Google backup, so they return on a new device.</p>
-
-<h2>Computers on your network</h2>
-<p>If you add a folder from a computer on your home network, Tvmisu connects to that computer directly. The user name and password you enter are used only to sign in to that computer. The password is kept encrypted on your device and is not part of any backup.</p>
+<p>Tvmisu reads the names, sizes and pictures of the files in the folders you choose, and plays them from where they are. Films are never copied, uploaded or shared. Which folders you added, your ratings, notes, tags, chosen pictures and where you stopped watching are kept on your device only.</p>
 
 <h2>Film information from TMDB</h2>
-<p>To show covers, cast and overviews, Tvmisu sends the title and year read from a film's file name to <a href="https://www.themoviedb.org">The Movie Database (TMDB)</a> and downloads the matching details and pictures. Nothing about you or your account is added to it; as with any internet request, TMDB receives your IP address, and the answers are kept on your device so each film is asked about only once. TMDB's own <a href="https://www.themoviedb.org/privacy-policy">privacy policy</a> applies to these requests.</p>
+<p>To show covers, cast and overviews, Tvmisu sends the title and year read from a film's file name to <a href="https://www.themoviedb.org">The Movie Database (TMDB)</a> and downloads the matching details and pictures. No other information is sent with it, and the answers are kept on your device so each film is asked about only once. TMDB's own <a href="https://www.themoviedb.org/privacy-policy">privacy policy</a> applies to these requests.</p>
 
 <h2>Trailers from YouTube</h2>
-<p>Nothing happens with YouTube until you choose Trailer. On Apple devices, the trailer plays in YouTube's privacy-enhanced player (youtube-nocookie.com) inside the app. On Android, it opens in the YouTube app or your browser. While it plays, YouTube receives the usual information any web player receives, such as your IP address. <a href="https://policies.google.com/privacy">Google's privacy policy</a> applies.</p>
+<p>When you tap Trailer, the trailer plays in YouTube's privacy-enhanced player (youtube-nocookie.com) inside the app. Nothing happens with YouTube until you tap Trailer. While it plays, YouTube receives the usual information any web player receives, such as your IP address. <a href="https://policies.google.com/privacy">Google's privacy policy</a> applies.</p>
+
+<h2>Tvmisu in the browser</h2>
+<p>The browser version at tvmisu.com/app also leaves your films on your drive: they are never uploaded. To find covers, cast and overviews, it sends the title and year read from a film's file name to tvmisu.com, which passes the request on to TMDB without your IP address and may keep the answer for reuse. The answer is stored without anything that says who asked. Most pictures load straight from TMDB, which receives your IP address as any website does. The browser version has no analytics.</p>
+
+<h2>The website</h2>
+<p>The home page of tvmisu.com counts visits with <a href="https://plausible.io/data-policy">Plausible Analytics</a>, to show how many people visit and which links they follow. Plausible sets no cookies and stores nothing on your device. It records the page visited, the page you came from, the links you follow to other sites, how far and how long you read, your browser, operating system and type of device, and your approximate location (country, region and city). Your IP address is used to work this out and is not stored. The figures cannot be used to recognise you from one day to the next.</p>
+<p>As with any website, the company hosting tvmisu.com receives your IP address in order to deliver the pages.</p>
 
 <h2>Children</h2>
-<p>Tvmisu collects no personal information from anyone, children included.</p>
+<p>The app collects no personal information from anyone, children included.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be on this page with a new date.</p>
 
 <hr>
-<p class="small">Tvmisu · Lonsi Mai · Last updated 22 December 2026<br>Questions: <a href="mailto:hi@lonsimai.com">hi@lonsimai.com</a></p>
+<p class="small">Tvmisu · Lonsi Mai · Last updated 23 December 2026<br>Questions: <a class="mail" data-a="hi" data-b="tvmisu.com">hi (at) tvmisu (dot) com</a></p>
 </main>
+<script>
+for (const a of document.querySelectorAll('.mail')) { const m = [a.dataset.a, a.dataset.b].join(String.fromCharCode(64)); a.textContent = m; a.href = 'mail' + 'to:' + m; }
+</script>
 </body>
 </html>
